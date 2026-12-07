@@ -1,0 +1,3 @@
+# Your own picks, e.g. from funding news you read (Inc42, Entrackr, YourStory). Always selected.
+# founded = year; is_hiring = y/n; tags separated by ;
+name,website,city,industry,one_liner,description,tags,founded,team_size,is_hiring,stage,why,source_url
