@@ -37,7 +37,7 @@ export async function saveBackground(_: BackgroundState, formData: FormData): Pr
   let cvText = "";
   let cvName = "";
   if (file instanceof File && file.size > 0) {
-    if (file.size > 5 * 1024 * 1024) return { error: "That CV is over 5 MB. Try a smaller PDF." };
+    if (file.size > 4 * 1024 * 1024) return { error: "That CV is over 4 MB. Try a smaller PDF." };
     if (!/\.(pdf|docx|txt|md)$/i.test(file.name)) return { error: "Upload a PDF, DOCX or TXT file." };
     try {
       cvText = await cvToText(file);

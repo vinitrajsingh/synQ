@@ -84,7 +84,7 @@ export function BackgroundForm({ answers, cvName, hadProfile, sectors }:
       {/* CV */}
       <section>
         <h2 className="text-[15px] font-semibold tracking-[-0.02em]">Your CV</h2>
-        <p className="mb-3 mt-0.5 text-[13px] text-fg-3">PDF, DOCX or TXT, up to 5 MB. We read your education, experience and skills.</p>
+        <p className="mb-3 mt-0.5 text-[13px] text-fg-3">PDF, DOCX or TXT, up to 4 MB. We read your education, experience and skills.</p>
         <label
           onDragOver={(e) => { e.preventDefault(); setDragging(true); }}
           onDragLeave={() => setDragging(false)}

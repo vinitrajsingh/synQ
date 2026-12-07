@@ -8,7 +8,7 @@ const nextConfig: NextConfig = {
   serverExternalPackages: ["@electric-sql/pglite", "unpdf", "mammoth"],
   experimental: {
     // CV uploads go through a Server Action; the default limit is 1 MB.
-    serverActions: { bodySizeLimit: "6mb" },
+    serverActions: { bodySizeLimit: "4.5mb" }, // Vercel functions accept up to 4.5 MB
   },
   turbopack: {
     root: process.cwd(),
