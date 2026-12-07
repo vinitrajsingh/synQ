@@ -1,0 +1,1272 @@
+[
+ {
+  "id": "harshil-mathur",
+  "name": "Harshil Mathur",
+  "title": "CEO & Co-founder",
+  "company": "razorpay",
+  "education": [
+   "IIT Roorkee"
+  ],
+  "past_companies": [
+   "Schlumberger"
+  ],
+  "facts": [
+   "Worked in the Middle East before Razorpay",
+   "Co-founded SDS Labs, IIT Roorkee's student software group",
+   "Started Razorpay after payment-gateway pain on a crowdfunding project"
+  ],
+  "interests": [],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/razorpay"
+  ]
+ },
+ {
+  "id": "shashank-kumar",
+  "name": "Shashank Kumar",
+  "title": "MD & Co-founder",
+  "company": "razorpay",
+  "education": [
+   "IIT Roorkee"
+  ],
+  "past_companies": [
+   "Microsoft"
+  ],
+  "facts": [
+   "Joined Microsoft in the US after graduating",
+   "Co-founded SDS Labs at IIT Roorkee"
+  ],
+  "interests": [],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/razorpay"
+  ]
+ },
+ {
+  "id": "akash-sinha",
+  "name": "Akash Sinha",
+  "title": "Co-founder & CEO",
+  "company": "cashfree-payments",
+  "education": [
+   "IIIT Hyderabad"
+  ],
+  "past_companies": [
+   "Amazon"
+  ],
+  "facts": [
+   "Grew up in a small town in Jharkhand",
+   "Credits IIIT Hyderabad for his full-stack and 0-to-1 skills",
+   "Experimented with several product ideas before Cashfree"
+  ],
+  "interests": [],
+  "hometown": "Jharkhand",
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/cashfree-payments",
+   "https://yourstory.com/2021/01/product-roadmap-hyperlocal-digital-payment-cashfree-fintech-startup",
+   "https://kr-asia.com/cashfree-is-making-life-easier-for-online-companies-in-india-startup-stories"
+  ]
+ },
+ {
+  "id": "reeju-datta",
+  "name": "Reeju Datta",
+  "title": "Co-founder",
+  "company": "cashfree-payments",
+  "education": [
+   "IIT Kharagpur"
+  ],
+  "past_companies": [
+   "FabFurnish"
+  ],
+  "facts": [
+   "Worked on CRM, affiliate and mobile marketing at FabFurnish",
+   "Leads Cashfree's AI fraud-detection push (Secure ID)"
+  ],
+  "interests": [],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/cashfree-payments",
+   "https://crunchbase.com/person/reeju-datta"
+  ]
+ },
+ {
+  "id": "bharath-varma",
+  "name": "Bharath Varma",
+  "title": "Founder",
+  "company": "zuddl",
+  "education": [],
+  "past_companies": [
+   "Phoenix Live"
+  ],
+  "facts": [
+   "Ran an event agency (Phoenix Live) since 2014 for clients like Microsoft, Google and Deloitte",
+   "Co-owns music festivals including Riders Music Festival",
+   "Studied economics"
+  ],
+  "interests": [
+   "music",
+   "events"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/zuddl"
+  ]
+ },
+ {
+  "id": "vedha-sayyaparaju",
+  "name": "Vedha Sayyaparaju",
+  "title": "Founder",
+  "company": "zuddl",
+  "education": [],
+  "past_companies": [],
+  "facts": [],
+  "interests": [],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/zuddl"
+  ]
+ },
+ {
+  "id": "aayush-rai",
+  "name": "Aayush Rai",
+  "title": "Co-founder & CEO",
+  "company": "inito",
+  "education": [
+   "IIT Roorkee"
+  ],
+  "past_companies": [
+   "Siemens"
+  ],
+  "facts": [
+   "Worked in Siemens' medtech R&D centre",
+   "Founding member of the robotics club and head of the electronics club in college",
+   "Idea for Inito came up on a kayaking trip"
+  ],
+  "interests": [
+   "robotics",
+   "kayaking"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/inito",
+   "https://www.theweek.in/health/more/2024/09/28/inito-aims-to-revolutionise-home-diagnostics-with-biotech-and-ai.html",
+   "https://medium.com/plunge-to-the-pearl-interview-series/aayush-rai-co-founder-of-inito-fa69051d74a9"
+  ]
+ },
+ {
+  "id": "varun-av",
+  "name": "Varun AV",
+  "title": "Co-founder & CTO",
+  "company": "inito",
+  "education": [
+   "IIT Madras"
+  ],
+  "past_companies": [
+   "Siemens",
+   "General Electric"
+  ],
+  "facts": [
+   "Worked on machine vision and medical imaging at Siemens",
+   "Designed Inito's low-cost reader"
+  ],
+  "interests": [
+   "computer vision"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://theorg.com/org/inito/org-chart/varun-av"
+  ]
+ },
+ {
+  "id": "vivek-prakash",
+  "name": "Vivek Prakash",
+  "title": "Co-founder",
+  "company": "codingal",
+  "education": [
+   "IIT Roorkee"
+  ],
+  "past_companies": [
+   "HackerEarth"
+  ],
+  "facts": [
+   "B.Tech + M.Tech in Computer Science (2013)",
+   "Co-founded HackerEarth, the hackathon and competitive programming platform"
+  ],
+  "interests": [
+   "competitive programming",
+   "hackathons"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/codingal"
+  ]
+ },
+ {
+  "id": "satyam-baranwal",
+  "name": "Satyam Baranwal",
+  "title": "Co-founder",
+  "company": "codingal",
+  "education": [
+   "IIT Dhanbad"
+  ],
+  "past_companies": [
+   "Reliance Power",
+   "Skillovate Learning"
+  ],
+  "facts": [
+   "Helped start a large private coal mine for Reliance Power",
+   "Has taught kids since his school days and ran computer-literacy programmes with NGOs"
+  ],
+  "interests": [
+   "teaching",
+   "edtech"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/codingal"
+  ]
+ },
+ {
+  "id": "madhav-krishna",
+  "name": "Madhav Krishna",
+  "title": "Founder",
+  "company": "vahan",
+  "education": [
+   "Columbia University"
+  ],
+  "past_companies": [],
+  "facts": [
+   "Master's in artificial intelligence",
+   "Named a World Economic Forum Technology Pioneer"
+  ],
+  "interests": [
+   "AI"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/vahan"
+  ]
+ },
+ {
+  "id": "utkarsh-saxena",
+  "name": "Utkarsh Saxena",
+  "title": "Founder & CEO",
+  "company": "adalat-ai",
+  "education": [
+   "Harvard Law School",
+   "Harvard Kennedy School",
+   "University of Oxford"
+  ],
+  "past_companies": [
+   "Supreme Court of India"
+  ],
+  "facts": [
+   "Former Supreme Court of India law clerk",
+   "Worked as an economist for India's Chief Economic Adviser"
+  ],
+  "interests": [
+   "law",
+   "public policy"
+  ],
+  "hometown": null,
+  "linkedin": "https://www.linkedin.com/in/utkarsh-saxena-2048636a/",
+  "sources": [
+   "https://www.ycombinator.com/companies/adalat-ai"
+  ]
+ },
+ {
+  "id": "arghya-bhattacharya",
+  "name": "Arghya Bhattacharya",
+  "title": "Founder & CTO",
+  "company": "adalat-ai",
+  "education": [
+   "IIIT Hyderabad"
+  ],
+  "past_companies": [
+   "Enterpret",
+   "Equal"
+  ],
+  "facts": [
+   "First engineer at Enterpret",
+   "Led ML engineering at Equal",
+   "Published NLP, legal-AI and Indic speech research (ACL workshops, Interspeech)"
+  ],
+  "interests": [
+   "NLP",
+   "speech"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/adalat-ai"
+  ]
+ },
+ {
+  "id": "deepti-sanghi",
+  "name": "Deepti Sanghi",
+  "title": "Founder",
+  "company": "kodo",
+  "education": [],
+  "past_companies": [],
+  "facts": [
+   "Building corporate cards and spend management for Indian startups"
+  ],
+  "interests": [],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/kodo"
+  ]
+ },
+ {
+  "id": "swapnil-daga",
+  "name": "Swapnil Daga",
+  "title": "Co-founder",
+  "company": "algouniversity",
+  "education": [],
+  "past_companies": [
+   "Google",
+   "Apple"
+  ],
+  "facts": [
+   "SRE intern at Google, software engineer at Apple",
+   "Lead instructor at edtech startups for 2+ years"
+  ],
+  "interests": [
+   "teaching",
+   "competitive programming"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/algouniversity"
+  ]
+ },
+ {
+  "id": "manas-kumar-verma",
+  "name": "Manas Kumar Verma",
+  "title": "Founder",
+  "company": "algouniversity",
+  "education": [],
+  "past_companies": [],
+  "facts": [],
+  "interests": [],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/algouniversity"
+  ]
+ },
+ {
+  "id": "amit-singh-weekday",
+  "name": "Amit Singh",
+  "title": "Founder",
+  "company": "weekday",
+  "education": [],
+  "past_companies": [
+   "Memer"
+  ],
+  "facts": [
+   "Built and exited Memer, a consumer social app"
+  ],
+  "interests": [
+   "consumer social"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/weekday"
+  ]
+ },
+ {
+  "id": "chetan-dalal",
+  "name": "Chetan Dalal",
+  "title": "Founder",
+  "company": "weekday",
+  "education": [],
+  "past_companies": [
+   "Memer",
+   "Google",
+   "Goldman Sachs",
+   "Nexus Venture Partners"
+  ],
+  "facts": [
+   "Previously founded Memer (sold to ShareChat)"
+  ],
+  "interests": [],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/weekday"
+  ]
+ },
+ {
+  "id": "anubhav-malik",
+  "name": "Anubhav Malik",
+  "title": "Co-founder",
+  "company": "weekday",
+  "education": [],
+  "past_companies": [
+   "Unacademy",
+   "ShareChat",
+   "Memer"
+  ],
+  "facts": [],
+  "interests": [],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/weekday"
+  ]
+ },
+ {
+  "id": "raghav-malik",
+  "name": "Raghav Malik",
+  "title": "CEO",
+  "company": "algotest",
+  "education": [
+   "University of Waterloo",
+   "Columbia University"
+  ],
+  "past_companies": [],
+  "facts": [
+   "Started as an options market-maker in New York",
+   "Built low-latency trading software for Indian HFT firms"
+  ],
+  "interests": [
+   "options trading",
+   "quant finance"
+  ],
+  "hometown": null,
+  "linkedin": "https://www.linkedin.com/in/raghav-malik-96a8932/",
+  "sources": [
+   "https://www.ycombinator.com/companies/algotest"
+  ]
+ },
+ {
+  "id": "zj-lin",
+  "name": "ZJ Lin",
+  "title": "Co-founder & CPO",
+  "company": "landeed",
+  "education": [],
+  "past_companies": [
+   "GoLorry"
+  ],
+  "facts": [
+   "Co-founded GoLorry (YC W16) before Landeed"
+  ],
+  "interests": [],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/landeed"
+  ]
+ },
+ {
+  "id": "j-richards",
+  "name": "J Richards",
+  "title": "Co-founder & CEO",
+  "company": "landeed",
+  "education": [],
+  "past_companies": [
+   "GoLorry",
+   "Knight Vinke"
+  ],
+  "facts": [
+   "Two-time YC founder",
+   "Was a trader and analyst at an activist hedge fund"
+  ],
+  "interests": [],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/landeed"
+  ]
+ },
+ {
+  "id": "ayush-pateria",
+  "name": "Ayush Pateria",
+  "title": "Founder",
+  "company": "rocketsdr",
+  "education": [],
+  "past_companies": [],
+  "facts": [
+   "Describes himself as a hacker and entrepreneur"
+  ],
+  "interests": [
+   "hacking"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/rocketsdr"
+  ]
+ },
+ {
+  "id": "keshav-chouksey",
+  "name": "Keshav Chouksey",
+  "title": "Founder",
+  "company": "rocketsdr",
+  "education": [],
+  "past_companies": [],
+  "facts": [
+   "Focuses on growth and operations"
+  ],
+  "interests": [
+   "growth"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/rocketsdr"
+  ]
+ },
+ {
+  "id": "sambhav-jain",
+  "name": "Sambhav Jain",
+  "title": "Co-founder & CEO",
+  "company": "fampay",
+  "education": [
+   "IIT Roorkee"
+  ],
+  "past_companies": [
+   "Rivigo"
+  ],
+  "facts": [
+   "Started FamPay in his final year at IIT Roorkee, skipping placements",
+   "Built a canteen-ordering app on campus with his co-founder",
+   "Was in IIT Roorkee's choreography and dance section"
+  ],
+  "interests": [
+   "dance"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "public_email": {
+   "address": "founders@fampay.in",
+   "kind": "team alias",
+   "source": "https://www.producthunt.com/products/fampay"
+  },
+  "sources": [
+   "https://www.ycombinator.com/companies/fampay",
+   "https://techcrunch.com/2021/06/15/fampay-a-fintech-aimed-at-teens-in-india-raises-38-million",
+   "https://wellfound.com/company/fampay/people"
+  ]
+ },
+ {
+  "id": "kush-taneja",
+  "name": "Kush Taneja",
+  "title": "Co-founder",
+  "company": "fampay",
+  "education": [
+   "IIT Roorkee"
+  ],
+  "past_companies": [
+   "PhonePe",
+   "ShareChat",
+   "1mg"
+  ],
+  "facts": [
+   "Founded FamPay at 21",
+   "Stepped back from day-to-day work once FamPay became profitable"
+  ],
+  "interests": [],
+  "hometown": null,
+  "linkedin": null,
+  "public_email": {
+   "address": "founders@fampay.in",
+   "kind": "team alias",
+   "source": "https://www.producthunt.com/products/fampay"
+  },
+  "sources": [
+   "https://www.ycombinator.com/companies/fampay",
+   "https://wellfound.com/company/fampay/people"
+  ]
+ },
+ {
+  "id": "vimal-singh-rathore",
+  "name": "Vimal Singh Rathore",
+  "title": "Founder & CEO",
+  "company": "superkalam",
+  "education": [],
+  "past_companies": [
+   "coursavy",
+   "Unacademy"
+  ],
+  "facts": [
+   "Bootstrapped coursavy to an exit",
+   "Founding team member and growth lead at Unacademy"
+  ],
+  "interests": [
+   "edtech",
+   "growth"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/superkalam"
+  ]
+ },
+ {
+  "id": "aseem-gupta",
+  "name": "Aseem Gupta",
+  "title": "Founder & CTO",
+  "company": "superkalam",
+  "education": [],
+  "past_companies": [
+   "Razorpay"
+  ],
+  "facts": [
+   "Early engineer at Razorpay"
+  ],
+  "interests": [],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/superkalam"
+  ]
+ },
+ {
+  "id": "vivaan-baid",
+  "name": "Vivaan Baid",
+  "title": "Founder & CEO",
+  "company": "optifye-ai",
+  "education": [
+   "Duke University"
+  ],
+  "past_companies": [],
+  "facts": [
+   "Studied computer science and psychology",
+   "Grew up around his family's manufacturing business"
+  ],
+  "interests": [
+   "computer vision",
+   "manufacturing"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/optifye-ai"
+  ]
+ },
+ {
+  "id": "kushal-mohta",
+  "name": "Kushal Mohta",
+  "title": "Founder",
+  "company": "optifye-ai",
+  "education": [
+   "Duke University"
+  ],
+  "past_companies": [],
+  "facts": [
+   "ECE + CS at Duke",
+   "Built an efficiency system for a gear manufacturer's semi-automated lines"
+  ],
+  "interests": [
+   "manufacturing"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/optifye-ai"
+  ]
+ },
+ {
+  "id": "saksham-aggarwal",
+  "name": "Saksham Aggarwal",
+  "title": "Founder & CEO",
+  "company": "cardboard",
+  "education": [
+   "BITS Pilani"
+  ],
+  "past_companies": [
+   "Iterate AI",
+   "PYOR",
+   "Flint"
+  ],
+  "facts": [
+   "Published at ACL",
+   "Creates content on Instagram and LinkedIn (~250k monthly views)",
+   "School friends with his co-founder for ~15 years"
+  ],
+  "interests": [
+   "content creation",
+   "video",
+   "AI evaluation"
+  ],
+  "hometown": null,
+  "linkedin": "https://linkedin.com/in/sakshamagg27",
+  "sources": [
+   "https://www.ycombinator.com/companies/cardboard"
+  ],
+  "public_email": {
+   "address": "humans@cardboard.ai",
+   "kind": "team alias",
+   "source": "https://cardboard.ai"
+  }
+ },
+ {
+  "id": "ishan-sharma",
+  "name": "Ishan Sharma",
+  "title": "Founder & CTO",
+  "company": "cardboard",
+  "education": [],
+  "past_companies": [
+   "HackerRank"
+  ],
+  "facts": [
+   "Built a Windows app with 5M+ downloads at 14",
+   "Made internal launch videos for HackerRank demo days"
+  ],
+  "interests": [
+   "video editing",
+   "programming"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/cardboard"
+  ],
+  "public_email": {
+   "address": "humans@cardboard.ai",
+   "kind": "team alias",
+   "source": "https://cardboard.ai"
+  }
+ },
+ {
+  "id": "shourya-vir-jain",
+  "name": "Shourya Vir Jain",
+  "title": "Founder & CEO",
+  "company": "ramain",
+  "education": [
+   "IIT Delhi"
+  ],
+  "past_companies": [
+   "McKinsey & Company"
+  ],
+  "facts": [
+   "Competitive chess player (FIDE ~2100)",
+   "Electrical engineering at IIT Delhi"
+  ],
+  "interests": [
+   "chess"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/ramain"
+  ]
+ },
+ {
+  "id": "vansh-ramani",
+  "name": "Vansh Ramani",
+  "title": "Founder & CTO",
+  "company": "ramain",
+  "education": [
+   "IIT Delhi",
+   "Carnegie Mellon University"
+  ],
+  "past_companies": [],
+  "facts": [
+   "AI researcher at CMU",
+   "Published at ICLR and ICML",
+   "His vector-search work was merged into Meta's FAISS"
+  ],
+  "interests": [
+   "machine learning research"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/ramain"
+  ]
+ },
+ {
+  "id": "aadit-palicha",
+  "name": "Aadit Palicha",
+  "title": "Co-founder & CEO",
+  "company": "zepto",
+  "education": [
+   "Stanford University"
+  ],
+  "past_companies": [
+   "GoPool",
+   "KiranaKart"
+  ],
+  "facts": [
+   "Left Stanford computer science to build Zepto",
+   "From Mumbai, grew up in Dubai",
+   "Built GoPool, a carpool app for parents, earlier"
+  ],
+  "interests": [],
+  "hometown": "Mumbai",
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/zepto",
+   "https://www.businesstoday.in/latest/corporate/story/how-two-19-year-old-stanford-dropouts-founded-zepto-312034-2021-11-12",
+   "https://india.entrepreneur.com/starting-a-business/the-delivery-wonderboys/447692"
+  ]
+ },
+ {
+  "id": "kaivalya-vohra",
+  "name": "Kaivalya Vohra",
+  "title": "Co-founder & CTO",
+  "company": "zepto",
+  "education": [
+   "Stanford University"
+  ],
+  "past_companies": [
+   "KiranaKart"
+  ],
+  "facts": [
+   "Left Stanford computer science to build Zepto",
+   "From Mumbai, grew up in Dubai"
+  ],
+  "interests": [],
+  "hometown": "Mumbai",
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/zepto",
+   "https://www.cnbc.com/2022/08/03/zepto-19-year-old-founders-share-tips-on-how-to-build-a-business.html"
+  ]
+ },
+ {
+  "id": "samanyou-garg",
+  "name": "Samanyou Garg",
+  "title": "Founder",
+  "company": "writesonic",
+  "education": [
+   "University of Manchester"
+  ],
+  "past_companies": [],
+  "facts": [
+   "Computer science degree",
+   "Won the 2019 Global Undergraduate Award for ML research on group emotion recognition"
+  ],
+  "interests": [
+   "machine learning",
+   "AI search"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/writesonic"
+  ]
+ },
+ {
+  "id": "akash-anand",
+  "name": "Akash Anand",
+  "title": "Co-founder & CEO",
+  "company": "clueso",
+  "education": [],
+  "past_companies": [
+   "Desklamp"
+  ],
+  "facts": [
+   "Designer and developer who owns Clueso's product journey from design to user research",
+   "Co-founded Desklamp, a note-taking app, before Clueso",
+   "Leads AI video creation for product, support and training teams"
+  ],
+  "interests": [
+   "design",
+   "video",
+   "user research"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/clueso",
+   "https://crunchbase.com/organization/clueso",
+   "https://standout.work/companies/3802334b-3a66-47a6-8450-d4cd38095eef"
+  ]
+ },
+ {
+  "id": "neel-balar",
+  "name": "Neel Balar",
+  "title": "Chief Business Officer",
+  "company": "clueso",
+  "education": [
+   "IIT Madras"
+  ],
+  "past_companies": [
+   "Desklamp"
+  ],
+  "facts": [
+   "Studied Engineering Design and Data Science",
+   "Led IIT Madras's student Hyperloop team at the SpaceX Hyperloop competition",
+   "Scaled a note-taking app to 20K+ users in college"
+  ],
+  "interests": [
+   "hyperloop",
+   "design"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/clueso"
+  ]
+ },
+ {
+  "id": "prajwal-prakash",
+  "name": "Prajwal Prakash",
+  "title": "Co-founder & CTO",
+  "company": "clueso",
+  "education": [
+   "IIT Madras"
+  ],
+  "past_companies": [
+   "Adobe",
+   "Desklamp"
+  ],
+  "facts": [
+   "From Bengaluru",
+   "Top of his CS batch (2022)",
+   "AI intern at Adobe",
+   "Writes stand-up comedy sets"
+  ],
+  "interests": [
+   "stand-up comedy",
+   "quantum ML"
+  ],
+  "hometown": "Bengaluru",
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/clueso"
+  ]
+ },
+ {
+  "id": "siddarth-jain",
+  "name": "Siddarth Jain",
+  "title": "Co-founder & CEO",
+  "company": "drdroid",
+  "education": [
+   "IIT Delhi"
+  ],
+  "past_companies": [
+   "Accel",
+   "Shadowfax"
+  ],
+  "facts": [
+   "Electrical engineering at IIT Delhi",
+   "Data scientist and chief of staff at Shadowfax",
+   "Was an investor at Accel"
+  ],
+  "interests": [],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/drdroid"
+  ],
+  "public_email": {
+   "address": "founders@drdroid.io",
+   "kind": "team alias",
+   "source": "https://www.ycombinator.com/companies/drdroid"
+  }
+ },
+ {
+  "id": "dipesh-mittal",
+  "name": "Dipesh Mittal",
+  "title": "Founder & Architect",
+  "company": "drdroid",
+  "education": [],
+  "past_companies": [
+   "Shadowfax",
+   "Labstreet",
+   "PayPal"
+  ],
+  "facts": [
+   "About 10 years in software engineering"
+  ],
+  "interests": [
+   "cycling",
+   "fantasy fiction",
+   "history"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/drdroid"
+  ],
+  "public_email": {
+   "address": "founders@drdroid.io",
+   "kind": "team alias",
+   "source": "https://www.ycombinator.com/companies/drdroid"
+  }
+ },
+ {
+  "id": "rohit-taneja",
+  "name": "Rohit Taneja",
+  "title": "Founder & CEO",
+  "company": "decentro",
+  "education": [],
+  "past_companies": [],
+  "facts": [
+   "Wants to work on payments, then blockchain, then climate"
+  ],
+  "interests": [
+   "climate",
+   "blockchain"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/decentro"
+  ]
+ },
+ {
+  "id": "abhinav-chugh",
+  "name": "Abhinav Chugh",
+  "title": "Co-founder & CEO",
+  "company": "peoplebox",
+  "education": [
+   "IIT Delhi",
+   "UCD Smurfit Business School"
+  ],
+  "past_companies": [
+   "VideoCrisp",
+   "Waybiz"
+  ],
+  "facts": [
+   "Invited to the US International Visitor Leadership Program"
+  ],
+  "interests": [
+   "AI"
+  ],
+  "hometown": null,
+  "linkedin": "https://www.linkedin.com/in/abhinavchugh/",
+  "sources": [
+   "https://www.ycombinator.com/companies/peoplebox"
+  ]
+ },
+ {
+  "id": "alagu-m",
+  "name": "Alagu M",
+  "title": "Co-founder",
+  "company": "peoplebox",
+  "education": [
+   "NIT Trichy"
+  ],
+  "past_companies": [
+   "Practo",
+   "Markupwand",
+   "Askmile"
+  ],
+  "facts": [
+   "Led product at Practo (1M+ downloads, 10 countries)"
+  ],
+  "interests": [
+   "badminton",
+   "yoga",
+   "product management"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/peoplebox"
+  ]
+ },
+ {
+  "id": "apoorve-singhal",
+  "name": "Apoorve Singhal",
+  "title": "Co-founder & CEO",
+  "company": "slidely-ai",
+  "education": [
+   "IIT Kharagpur"
+  ],
+  "past_companies": [],
+  "facts": [
+   "CS + AI at IIT Kharagpur",
+   "Wrote self-driving code as a sophomore",
+   "Built BookMySlot and Auto-OTP (10K+ users)"
+  ],
+  "interests": [
+   "self-driving",
+   "AI research"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/slidely-ai"
+  ]
+ },
+ {
+  "id": "nikhil-shah",
+  "name": "Nikhil Shah",
+  "title": "Co-founder & CTO",
+  "company": "slidely-ai",
+  "education": [
+   "University of Oregon"
+  ],
+  "past_companies": [
+   "CERN",
+   "Amazon"
+  ],
+  "facts": [
+   "ML and computer-vision researcher (100+ citations)"
+  ],
+  "interests": [
+   "computer vision"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/slidely-ai"
+  ]
+ },
+ {
+  "id": "arjun-maheswaran",
+  "name": "Arjun Maheswaran",
+  "title": "Founder & CEO",
+  "company": "rowboat-labs",
+  "education": [],
+  "past_companies": [
+   "Agara AI",
+   "Twitter"
+  ],
+  "facts": [
+   "Co-founded Agara AI (acquired by Coinbase in 2021)"
+  ],
+  "interests": [
+   "open source",
+   "AI agents"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/rowboat-labs"
+  ]
+ },
+ {
+  "id": "ramnique-singh",
+  "name": "Ramnique Singh",
+  "title": "Founder",
+  "company": "rowboat-labs",
+  "education": [],
+  "past_companies": [
+   "Agara AI"
+  ],
+  "facts": [
+   "Co-founded Agara AI"
+  ],
+  "interests": [
+   "LLMs"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/rowboat-labs"
+  ]
+ },
+ {
+  "id": "kabir-nagral",
+  "name": "Kabir Nagral",
+  "title": "Co-founder & CEO",
+  "company": "craze",
+  "education": [
+   "Harvard University"
+  ],
+  "past_companies": [],
+  "facts": [
+   "Left Harvard computer science to build Craze"
+  ],
+  "interests": [
+   "football",
+   "basketball",
+   "cricket"
+  ],
+  "hometown": "Mumbai",
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/craze"
+  ]
+ },
+ {
+  "id": "deepit-patil",
+  "name": "Deepit Patil",
+  "title": "Founder & CTO",
+  "company": "craze",
+  "education": [
+   "IIT Delhi"
+  ],
+  "past_companies": [],
+  "facts": [
+   "Left IIT Delhi computational mechanics to build Craze"
+  ],
+  "interests": [],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/craze"
+  ]
+ },
+ {
+  "id": "ravish-naresh",
+  "name": "Ravish Naresh",
+  "title": "Founder & CEO",
+  "company": "khatabook",
+  "education": [],
+  "past_companies": [],
+  "facts": [],
+  "interests": [],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/khatabook"
+  ]
+ },
+ {
+  "id": "maitreya-wagh",
+  "name": "Maitreya Wagh",
+  "title": "Founder & CEO",
+  "company": "bolna-ai",
+  "education": [],
+  "past_companies": [],
+  "facts": [
+   "Engineer turned consultant turned AI founder",
+   "Building voice-AI orchestration for India"
+  ],
+  "interests": [
+   "sports",
+   "travel"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/bolna-ai"
+  ]
+ },
+ {
+  "id": "prateek-sachan",
+  "name": "Prateek Sachan",
+  "title": "Founder & CTO",
+  "company": "bolna-ai",
+  "education": [],
+  "past_companies": [
+   "Zomato",
+   "Tata 1mg",
+   "BrowserStack",
+   "Atlassian"
+  ],
+  "facts": [
+   "Builds voice API infrastructure for India"
+  ],
+  "interests": [
+   "voice AI"
+  ],
+  "hometown": null,
+  "linkedin": null,
+  "sources": [
+   "https://www.ycombinator.com/companies/bolna-ai"
+  ]
+ }
+]
