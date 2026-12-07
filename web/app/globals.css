@@ -65,6 +65,15 @@
     scrollbar-color: var(--color-line-2) transparent;
   }
   summary::-webkit-details-marker { display: none; }
+  /* keep autofilled fields in our dark style instead of the browser's pale blue */
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus {
+    -webkit-text-fill-color: var(--color-fg);
+    caret-color: var(--color-fg);
+    -webkit-box-shadow: 0 0 0 1000px var(--color-panel-2) inset;
+    transition: background-color 9999s ease-out 0s;
+  }
 }
 
 @layer components {

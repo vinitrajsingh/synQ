@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // hide the idle dev badge (it overlapped the page corners); errors still show during development
+  devIndicators: false,
   // Embedded Postgres (local fallback when DATABASE_URL is not set) and the PDF reader ship WASM/worker
   // files, so they are loaded from node_modules at runtime instead of being bundled.
   serverExternalPackages: ["@electric-sql/pglite", "unpdf", "mammoth"],

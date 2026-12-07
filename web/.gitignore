@@ -46,3 +46,4 @@ next-env.d.ts
 
 # original 4K source footage (the site serves the optimised files in public/video)
 public/footer-video/
+public/auth/*.jpg

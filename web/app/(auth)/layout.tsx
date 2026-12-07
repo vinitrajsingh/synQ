@@ -4,9 +4,9 @@ import { Logo } from "@/components/ui";
 
 export default function AuthLayout({ children }: { children: React.ReactNode }) {
   return (
-    <div className="grid min-h-dvh lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
+    <div className="flex min-h-dvh">
       {/* form */}
-      <div className="flex min-h-dvh flex-col px-6 sm:px-10 lg:px-14">
+      <div className="flex min-h-dvh min-w-0 flex-1 flex-col px-6 sm:px-10 lg:px-14">
         <header className="flex h-20 items-center">
           <Link href="/" aria-label="synQ home"><Logo /></Link>
         </header>
@@ -19,11 +19,9 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
         </footer>
       </div>
 
-      {/* product showcase */}
-      <aside className="hidden p-3 lg:block" aria-hidden="true">
-        <div className="sticky top-3 h-[calc(100dvh-1.5rem)]">
-          <AuthShowcase />
-        </div>
+      {/* photo: full height, edge to edge, a little under half the screen */}
+      <aside className="sticky top-0 hidden h-dvh shrink-0 lg:block lg:w-[46vw] lg:max-w-[960px]" aria-hidden="true">
+        <AuthShowcase />
       </aside>
     </div>
   );
