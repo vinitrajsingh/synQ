@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { Instrument_Serif } from "next/font/google";
 import seed from "@/data/seed.json";
 import {
   DossierCard, DraftPreview, EvidenceList, PeoplePreview, PipelinePreview, ReadPreview, StepCard, STEP_ICONS,
@@ -7,9 +6,7 @@ import {
 import { IconArrowRight, IconPipeline, IconShield, IconLink, IconMail } from "@/components/icons";
 import { Kicker, LinkButton, Logo } from "@/components/ui";
 import { ClosingScene } from "@/components/closing-scene";
-
-// Display serif for the closing headline only (self-hosted by next/font at build time).
-const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["italic"], display: "swap" });
+import { serif } from "@/lib/fonts";
 
 const verified = seed.founders.filter((f) => ["published", "verified", "manual"].includes(f.email?.status ?? "")).length;
 const STATS = [
