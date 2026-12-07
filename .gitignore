@@ -1,0 +1,11 @@
+# secrets
+.env
+*.env
+!.env.example
+# pipeline outputs and caches (regenerate with run.py)
+data-pipeline/data/
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
