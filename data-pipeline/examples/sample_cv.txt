@@ -1,0 +1,18 @@
+Sample Student
+Bengaluru | sample@example.com
+
+EDUCATION
+B.Tech in Computer Science, IIT Bombay, 2022-2026
+
+EXPERIENCE
+Software Engineering Intern, Razorpay (May 2025 - Jul 2025)
+Built payment reconciliation services in Go and PostgreSQL; reduced settlement latency by 30%.
+Machine Learning Intern, Flipkart (May 2024 - Jul 2024)
+Trained ranking models with PyTorch for search.
+
+PROJECTS
+AI cold-email agent: Python, FastAPI, React, LLM, RAG.
+UPI expense tracker: Flutter, Firebase.
+
+SKILLS
+Python, TypeScript, React, Node.js, SQL, Docker, AWS, Machine Learning, LLMs

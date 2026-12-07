@@ -1,0 +1,12 @@
+{
+  "name": "Sample Student",
+  "hometown": "Jaipur",
+  "current_city": "Bengaluru",
+  "roles": ["engineering"],
+  "team_size_pref": "early",
+  "sectors": ["Fintech", "AI"],
+  "interests": ["LLM agents", "payments infrastructure", "developer tools"],
+  "colleges": [],
+  "past_companies": [],
+  "about": "Final-year CS student who builds full-stack products with Python, React and LLMs."
+}
