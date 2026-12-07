@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #09090b;
+  --color-panel: #0e0e11;
+  --color-panel-2: #131317;
+  --color-hover: #18181d;
+  --color-line: #1d1d23;
+  --color-line-2: #28282f;
+  --color-fg: #ededf0;
+  --color-fg-2: #a3a3ad;
+  --color-fg-3: #72727c;
+  --color-fg-4: #4f4f58;
+  --color-accent: #ff6a2b;
+  --color-accent-2: #ff8b5c;
+  --color-ok: #52d68a;
+  --color-warn: #f5b84a;
+  --color-bad: #f2726f;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --animate-rise: rise 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-fade: fade 0.3s ease-out both;
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background: var(--color-bg);
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.55;
+    font-feature-settings: "ss01", "cv11";
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: rgb(255 106 43 / 0.28);
+    color: #fff;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  input, textarea, select, button {
+    font: inherit;
+    color: inherit;
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-line-2) transparent;
+  }
+  summary::-webkit-details-marker { display: none; }
+}
+
+@layer components {
+  /* inputs */
+  .field {
+    width: 100%;
+    background: var(--color-panel-2);
+    border: 1px solid var(--color-line-2);
+    border-radius: 10px;
+    padding: 9px 12px;
+    font-size: 14px;
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .field::placeholder { color: var(--color-fg-4); }
+  .field:hover { border-color: #34343c; }
+  .field:focus { outline: none; border-color: var(--color-fg-3); background: #16161b; }
+
+  .label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--color-fg-2);
+    margin-bottom: 6px;
+  }
+
+  /* small uppercase-free eyebrow with a trailing rule, as on editorial sites */
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--color-fg-3);
+  }
+  .eyebrow::after {
+    content: "";
+    width: 28px;
+    height: 1px;
+    background: var(--color-line-2);
+  }
+
+  .card {
+    background: var(--color-panel);
+    border: 1px solid var(--color-line);
+    border-radius: 14px;
+  }
+
+  .hairline { border-color: var(--color-line); }
+
+  /* subtle dotted grid used behind the landing hero */
+  .grid-bg {
+    background-image: radial-gradient(rgb(255 255 255 / 0.06) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+}
