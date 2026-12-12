@@ -4,6 +4,7 @@ from __future__ import annotations
 import hashlib
 import json
 import logging
+import threading
 import time
 import urllib.parse
 import urllib.robotparser
@@ -18,34 +19,52 @@ _session = requests.Session()
 _session.headers.update({"User-Agent": config.USER_AGENT, "Accept-Language": "en-IN,en;q=0.8"})
 _robots: dict[str, urllib.robotparser.RobotFileParser] = {}
 _last_hit: dict[str, float] = {}
+_locks_guard = threading.Lock()
+_host_locks: dict[str, threading.Lock] = {}
+
+
+def _host_lock(host: str) -> threading.Lock:
+    with _locks_guard:
+        return _host_locks.setdefault(host, threading.Lock())
 
 
 def _throttle(host: str, delay: float) -> None:
-    wait = _last_hit.get(host, 0.0) + delay - time.monotonic()
-    if wait > 0:
-        time.sleep(wait)
-    _last_hit[host] = time.monotonic()
+    """Space out requests to one host. Thread-safe: many companies can be crawled in parallel,
+    but requests to the same host still wait their turn."""
+    with _host_lock(host):
+        wait = _last_hit.get(host, 0.0) + delay - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        _last_hit[host] = time.monotonic()
+
+
+def _load_robots(base: str, host: str) -> urllib.robotparser.RobotFileParser:
+    rp = urllib.robotparser.RobotFileParser()
+    try:
+        _throttle(host, config.CRAWL_DELAY)
+        r = _session.get(base + "/robots.txt", timeout=config.TIMEOUT)
+        if 400 <= r.status_code < 500:
+            rp.allow_all = True
+        elif r.status_code >= 500:
+            rp.disallow_all = True
+        else:
+            rp.parse(r.text.splitlines())
+    except requests.RequestException:
+        rp.disallow_all = True
+    return rp
 
 
 def robots_allows(url: str) -> bool:
-    """RFC 9309: 4xx robots.txt means allowed; 5xx or unreachable means disallowed."""
+    """RFC 9309: 4xx robots.txt means allowed; 5xx or unreachable means disallowed.
+    Fetched once per site, even when several threads ask at the same time."""
     parts = urllib.parse.urlsplit(url)
     base = f"{parts.scheme}://{parts.netloc}"
     rp = _robots.get(base)
     if rp is None:
-        rp = urllib.robotparser.RobotFileParser()
-        try:
-            _throttle(parts.netloc.lower(), config.CRAWL_DELAY)
-            r = _session.get(base + "/robots.txt", timeout=config.TIMEOUT)
-            if 400 <= r.status_code < 500:
-                rp.allow_all = True
-            elif r.status_code >= 500:
-                rp.disallow_all = True
-            else:
-                rp.parse(r.text.splitlines())
-        except requests.RequestException:
-            rp.disallow_all = True
-        _robots[base] = rp
+        with _host_lock("robots:" + base):
+            rp = _robots.get(base)
+            if rp is None:
+                rp = _robots[base] = _load_robots(base, parts.netloc.lower())
     return rp.can_fetch(config.UA_TOKEN, url)
 
 

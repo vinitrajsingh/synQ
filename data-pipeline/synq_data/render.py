@@ -11,6 +11,7 @@ import hashlib
 import logging
 import time
 import urllib.parse
+from concurrent.futures import ThreadPoolExecutor
 
 from . import config, http
 
@@ -18,6 +19,9 @@ log = logging.getLogger("synq.render")
 
 _pw = None
 _browser = None
+# Playwright's sync API must stay on the thread that started it, so all rendering runs on one worker
+# thread; crawler threads just hand URLs to it.
+_worker = ThreadPoolExecutor(max_workers=1, thread_name_prefix="render")
 
 
 def _start():
@@ -26,11 +30,11 @@ def _start():
         from playwright.sync_api import sync_playwright
         _pw = sync_playwright().start()
         _browser = _pw.chromium.launch()
-        atexit.register(_stop)
+        atexit.register(shutdown)
     return _browser
 
 
-def _stop():
+def _stop_now():
     global _pw, _browser
     try:
         if _browser:
@@ -42,7 +46,21 @@ def _stop():
     _browser = _pw = None
 
 
+def shutdown():
+    """Close the browser on its own thread. Safe to call more than once, or at interpreter exit."""
+    if _browser is None:
+        return
+    try:
+        _worker.submit(_stop_now).result(timeout=30)
+    except Exception:  # worker already shut down at exit: the process is ending anyway
+        pass
+
+
 def render(url: str) -> str | None:
+    return _worker.submit(_render, url).result()
+
+
+def _render(url: str) -> str | None:
     key = hashlib.sha1(("render:" + url).encode()).hexdigest()
     path = config.CACHE_DIR / key[:2] / key
     if path.exists():
