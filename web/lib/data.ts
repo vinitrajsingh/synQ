@@ -112,7 +112,7 @@ export async function getMatches(userId: string): Promise<{ profile: Profile; ma
 // ---------------------------------------------------------------- outreach
 // ISO 8601 in UTC, so Date parsing behaves the same in every browser and on the server
 const iso = (col: string) => `to_char(${col} at time zone 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS"Z"') as ${col}`;
-const OUTREACH_COLS = `founder_id, status, subject, body, to_email, next_step, ${iso("created_at")}, ${iso("updated_at")},
+const OUTREACH_COLS = `founder_id, status, subject, body, to_email, next_step, jd, ${iso("created_at")}, ${iso("updated_at")},
   ${iso("sent_at")}, ${iso("follow_up_at")}`;
 
 export async function listOutreach(userId: string): Promise<Outreach[]> {
@@ -125,12 +125,23 @@ export async function getOutreach(userId: string, founderId: string): Promise<Ou
   return rows[0] ?? null;
 }
 
-export async function upsertDraft(userId: string, founderId: string, d: { subject: string; body: string; to: string }) {
+export async function upsertDraft(userId: string, founderId: string,
+  d: { subject: string; body: string; to: string; jd?: string }) {
   await query(
-    `insert into outreach (user_id, founder_id, status, subject, body, to_email) values ($1, $2, 'draft', $3, $4, $5)
-     on conflict (user_id, founder_id) do update set subject = $3, body = $4, to_email = $5, updated_at = now()`,
-    [userId, founderId, d.subject, d.body, d.to],
+    `insert into outreach (user_id, founder_id, status, subject, body, to_email, jd)
+     values ($1, $2, 'draft', $3, $4, $5, coalesce($6, ''))
+     on conflict (user_id, founder_id) do update set subject = $3, body = $4, to_email = $5,
+       jd = coalesce($6, outreach.jd), updated_at = now()`,
+    [userId, founderId, d.subject, d.body, d.to, d.jd ?? null],
   );
+}
+
+/** File name and size of the uploaded CV, for the attachment chip. */
+export async function getCvMeta(userId: string): Promise<{ name: string; size: number } | null> {
+  const rows = await query<{ cv_name: string | null; size: number | null }>(
+    "select cv_name, octet_length(cv_file)::int as size from profiles where user_id = $1", [userId]);
+  const r = rows[0];
+  return r?.cv_name && r.size ? { name: r.cv_name, size: r.size } : null;
 }
 
 export async function markContacted(userId: string, founderId: string, d: { subject: string; body: string; to: string }) {

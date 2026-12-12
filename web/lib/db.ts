@@ -73,6 +73,7 @@ create table if not exists outreach (
   primary key (user_id, founder_id)
 );
 create table if not exists meta (key text primary key, value text not null);
+alter table outreach add column if not exists jd text not null default '';
 create index if not exists founders_startup_idx on founders(startup_id);
 create index if not exists outreach_user_idx on outreach(user_id, status);
 `;

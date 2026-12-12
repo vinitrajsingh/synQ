@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { requireUser } from "@/lib/auth";
-import { getFounders, getMatches, getProfile, listOutreach } from "@/lib/data";
+import { getCvMeta, getFounders, getMatches, getProfile, listOutreach } from "@/lib/data";
+import { smtpReady } from "@/lib/emailer";
+import { llmConfigured } from "@/lib/llm";
 import { emailLabel, type Outreach } from "@/lib/types";
 import { dueFollowUps } from "@/lib/views";
 import { draftTopMatches } from "@/app/actions/app";
@@ -19,8 +21,8 @@ export default async function MessagesPage({ searchParams }: PageProps<"/message
   const user = await requireUser();
   const sp = await searchParams;
   const view = sp.view === "outbox" || sp.view === "followups" ? "outbox" : "drafts";
-  const [items, founders, profileRow, m] = await Promise.all([
-    listOutreach(user.id), getFounders(), getProfile(user.id), getMatches(user.id),
+  const [items, founders, profileRow, m, cv] = await Promise.all([
+    listOutreach(user.id), getFounders(), getProfile(user.id), getMatches(user.id), getCvMeta(user.id),
   ]);
   const byId = new Map(founders.map((f) => [f.id, f]));
   const drafts = items.filter((o) => o.status === "draft");
@@ -114,17 +116,19 @@ export default async function MessagesPage({ searchParams }: PageProps<"/message
           <div className="min-w-0">
             {selected && f ? (
               selected.status === "draft" ? (
-                <DraftEditor key={selected.founder_id + selected.updated_at} founderId={f.id} founderName={f.name}
-                  initial={{ subject: selected.subject, body: selected.body, to: selected.to_email || f.email?.email || "" }}
+                <DraftEditor key={selected.founder_id + selected.updated_at} founderId={f.id} company={f.startup.name}
+                  initial={{ subject: selected.subject, body: selected.body, to: selected.to_email || f.email?.email || "",
+                    jd: selected.jd ?? "" }}
                   emailLabel={emailLabel(f.email)} alternatives={f.email?.alternatives ?? []}
-                  fallback={f.email?.fallback?.email ?? null} cvName={profileRow.cv_name} userEmail={user.email} />
+                  fallback={f.email?.fallback?.email ?? null} cv={cv} userEmail={user.email}
+                  aiReady={llmConfigured()} smtpReady={smtpReady()} />
               ) : (
                 <div className="card overflow-hidden">
                   {(sp.sent === "smtp" || sp.sent === "gmail") && (
                     <p className="border-b border-line bg-ok/[0.08] px-5 py-2.5 text-[13px] text-ok">
                       {sp.sent === "smtp"
-                        ? `Test email sent to ${user.email}. Check your inbox.`
-                        : `Gmail opened with this email addressed to ${user.email}. ${f.name} has moved to Contacted.`}
+                        ? `Test email sent to ${user.email}${cv ? ` with ${cv.name} attached` : ""}. Check your inbox.`
+                        : `Gmail opened with this email addressed to ${user.email}${cv ? `. Attach ${cv.name} there before sending` : ""}. ${f.name} has moved to Contacted.`}
                     </p>
                   )}
                   <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line px-5 py-3">

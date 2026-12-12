@@ -106,6 +106,7 @@ export function buildProfile(cvText: string, answers: Answers, fullName: string,
     team_size_pref: answers.team_size_pref ?? "any",
     interests,
     about: answers.about ?? "",
+    links: [answers.linkedin, answers.website].filter((u): u is string => !!u && /^https?:\/\//i.test(u)),
     match_text: ([expText ?? "", sec.other ?? "", interests.join(" "), answers.about ?? ""].join(" ").slice(0, 8000)
       .trim()) || text.slice(0, 8000),
   };

@@ -175,6 +175,17 @@ export function BackgroundForm({ answers, cvName, hadProfile, sectors }:
           defaultValue={answers.about} />
       </section>
 
+      <section className="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label htmlFor="linkedin" className="label">LinkedIn URL <span className="text-fg-4">(for your sign-off)</span></label>
+          <input id="linkedin" name="linkedin" className="field" placeholder="linkedin.com/in/you" defaultValue={answers.linkedin} />
+        </div>
+        <div>
+          <label htmlFor="website" className="label">GitHub or portfolio <span className="text-fg-4">(optional)</span></label>
+          <input id="website" name="website" className="field" placeholder="github.com/you" defaultValue={answers.website} />
+        </div>
+      </section>
+
       <div className="sticky bottom-0 -mx-1 flex flex-wrap items-center gap-3 border-t border-line bg-bg/90 px-1 py-4 backdrop-blur">
         <Button type="submit" variant="primary" size="lg" disabled={pending}>
           {pending ? "Reading your background" : firstTime ? "Save and see my people" : "Save changes"}

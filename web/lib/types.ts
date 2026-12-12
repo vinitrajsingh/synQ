@@ -61,6 +61,8 @@ export type Answers = {
   sectors?: string[];
   team_size_pref?: "early" | "growth" | "any";
   about?: string;
+  linkedin?: string;
+  website?: string;
 };
 
 export type Profile = {
@@ -75,6 +77,8 @@ export type Profile = {
   team_size_pref: "early" | "growth" | "any";
   interests: string[];
   about: string;
+  /** LinkedIn / GitHub / portfolio links for the email sign-off */
+  links?: string[];
   match_text: string;
   warning?: string;
   /** Text read from the uploaded CV (server side only; stripped before sending to the browser). */
@@ -105,6 +109,7 @@ export type Outreach = {
   body: string;
   to_email: string;
   next_step: string;
+  jd: string;
   created_at: string;
   updated_at: string;
   sent_at: string | null;
