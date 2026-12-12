@@ -9,3 +9,6 @@ __pycache__/
 .venv/
 venv/
 node_modules/
+
+# third-party founder lists (personal data, stay local)
+data-pipeline/yc-data/
